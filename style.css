@@ -1,0 +1,275 @@
+﻿*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body
+{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(135deg, #fdf6ec, #f7efe5, #edf5f1 );
+    color: #2F2F2F;
+}
+
+img {
+    max-width: 100%;
+    display:block
+}
+
+a {
+    text-decoration: none;
+}
+
+/*Header*/
+header{
+    background-color: #4a5d4f;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom:10px;
+}
+
+/*Navigation*/
+nav menu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+nav li {
+    display: inline-block;
+    margin: 10px;
+}
+
+nav a{
+    color: white;
+}
+
+nav a:hover{
+    color: #ffd166;
+}
+
+/*Mobile Menu*/
+#menu-btn {
+    display: none;
+    background: #ef476f;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/*Hero Section*/
+.hero{
+    text-align: center;
+    padding: 80px 20px;
+    background: white;
+}
+
+.hero h2{ 
+    font-size: 3rem;
+}
+
+.hero p{
+    margin: 20px 0;
+}
+
+/*Button*/
+.btn {
+    background-color: #6C9A8B;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #557C72;
+}
+
+/*Features*/
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+}
+
+.featrues div {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+}
+
+/*Introduction*/
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+.intro img{
+    width: 400px;
+    max-width: 100%;
+}
+
+/*About Page*/
+.content {
+    width: 80%;
+    margin: auto;
+    padding:20px;
+    background-color:white;
+
+
+}
+
+/*Shop Page*/
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fffdf8;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,.12);
+    border: 1px solid #e8ddd0;
+}
+
+ .card img {
+        width: 100%;
+        height: 250px;
+        border-radius: 10px;
+
+ }
+
+ .card p {
+     margin-bottom: 20px;
+ }
+
+    .card .btn {
+        display: inline-block;
+        margin-top: 10px;
+    }
+ /*Product Details*/
+
+.product-details {
+    display: flex;
+    gap: 40px;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+.product-detail img {
+    width: 400px;
+    max-width: 100%;
+}
+
+/*Contact*/
+
+.contact {
+    max-width: 700px;
+    margin: auto;
+    padding: 40px;
+    background-color: white;
+}
+
+.contact label {
+    display: block;
+    margin-top: 10px;
+}
+
+.contact form {
+        display: flex;
+        flex-direction: column;
+}
+
+.contact input, .contact textarea {
+        margin-bottom: 15px;
+        padding: 10px;
+
+}
+
+.contact button {
+        border: none;
+        margin-top: 15px;
+        background: #ef476f;
+}
+
+/*Footer*/
+footer {
+            background-color: #4a5d4f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 50px;
+
+}
+
+/*Back to Top Button*/
+#back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #ef476f;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/*Responsive Design*/
+
+@media (max-width: 768px) {
+
+    #menu-btn {
+        display: block;
+        margin: 10px auto;
+    }
+
+    #navbar {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #navbar.active {
+        display: block;
+    }
+
+    nav li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .intro img, .product-detail img {
+        width: 90%;
+    }
+
+    .contact {
+        width: 95%;
+        padding: 20px;
+    }
+}
